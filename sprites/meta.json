@@ -1,0 +1,263 @@
+{
+ "width": 340,
+ "height": 490,
+ "fps": 24,
+ "actors": {
+  "boy": {
+   "idle": {
+    "n": 1,
+    "x": 63,
+    "y": 52,
+    "w": 277,
+    "h": 438,
+    "cols": 1,
+    "capacity": 4,
+    "pages": [
+     "sprites/boy_idle.webp"
+    ]
+   },
+   "tense": {
+    "n": 48,
+    "x": 49,
+    "y": 55,
+    "w": 291,
+    "h": 435,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_tense.webp",
+     "sprites/boy_tense-1.webp"
+    ]
+   },
+   "shock": {
+    "n": 48,
+    "x": 55,
+    "y": 53,
+    "w": 285,
+    "h": 437,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_shock.webp",
+     "sprites/boy_shock-1.webp"
+    ]
+   },
+   "sad": {
+    "n": 48,
+    "x": 51,
+    "y": 54,
+    "w": 289,
+    "h": 436,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_sad.webp",
+     "sprites/boy_sad-1.webp"
+    ]
+   },
+   "angry": {
+    "n": 48,
+    "x": 51,
+    "y": 53,
+    "w": 285,
+    "h": 437,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_angry.webp",
+     "sprites/boy_angry-1.webp"
+    ]
+   },
+   "win": {
+    "n": 108,
+    "x": 19,
+    "y": 0,
+    "w": 321,
+    "h": 490,
+    "cols": 5,
+    "capacity": 15,
+    "pages": [
+     "sprites/boy_win.webp",
+     "sprites/boy_win-1.webp",
+     "sprites/boy_win-2.webp",
+     "sprites/boy_win-3.webp",
+     "sprites/boy_win-4.webp",
+     "sprites/boy_win-5.webp",
+     "sprites/boy_win-6.webp",
+     "sprites/boy_win-7.webp"
+    ]
+   },
+   "clap": {
+    "n": 48,
+    "x": 64,
+    "y": 51,
+    "w": 276,
+    "h": 439,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_clap.webp",
+     "sprites/boy_clap-1.webp"
+    ]
+   },
+   "cheer": {
+    "n": 120,
+    "x": 47,
+    "y": 49,
+    "w": 293,
+    "h": 441,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/boy_cheer.webp",
+     "sprites/boy_cheer-1.webp",
+     "sprites/boy_cheer-2.webp",
+     "sprites/boy_cheer-3.webp",
+     "sprites/boy_cheer-4.webp"
+    ]
+   },
+   "spin": {
+    "n": 72,
+    "x": 11,
+    "y": 0,
+    "w": 329,
+    "h": 490,
+    "cols": 5,
+    "capacity": 15,
+    "pages": [
+     "sprites/boy_spin.webp",
+     "sprites/boy_spin-1.webp",
+     "sprites/boy_spin-2.webp",
+     "sprites/boy_spin-3.webp",
+     "sprites/boy_spin-4.webp"
+    ]
+   }
+  },
+  "girl": {
+   "idle": {
+    "n": 1,
+    "x": 0,
+    "y": 86,
+    "w": 240,
+    "h": 404,
+    "cols": 1,
+    "capacity": 4,
+    "pages": [
+     "sprites/girl_idle.webp"
+    ]
+   },
+   "tense": {
+    "n": 48,
+    "x": 0,
+    "y": 85,
+    "w": 239,
+    "h": 405,
+    "cols": 8,
+    "capacity": 32,
+    "pages": [
+     "sprites/girl_tense.webp",
+     "sprites/girl_tense-1.webp"
+    ]
+   },
+   "shock": {
+    "n": 48,
+    "x": 69,
+    "y": 85,
+    "w": 213,
+    "h": 405,
+    "cols": 8,
+    "capacity": 32,
+    "pages": [
+     "sprites/girl_shock.webp",
+     "sprites/girl_shock-1.webp"
+    ]
+   },
+   "sad": {
+    "n": 48,
+    "x": 86,
+    "y": 86,
+    "w": 160,
+    "h": 404,
+    "cols": 8,
+    "capacity": 32,
+    "pages": [
+     "sprites/girl_sad.webp",
+     "sprites/girl_sad-1.webp"
+    ]
+   },
+   "angry": {
+    "n": 48,
+    "x": 54,
+    "y": 84,
+    "w": 224,
+    "h": 406,
+    "cols": 8,
+    "capacity": 32,
+    "pages": [
+     "sprites/girl_angry.webp",
+     "sprites/girl_angry-1.webp"
+    ]
+   },
+   "win": {
+    "n": 108,
+    "x": 0,
+    "y": 6,
+    "w": 298,
+    "h": 484,
+    "cols": 6,
+    "capacity": 18,
+    "pages": [
+     "sprites/girl_win.webp",
+     "sprites/girl_win-1.webp",
+     "sprites/girl_win-2.webp",
+     "sprites/girl_win-3.webp",
+     "sprites/girl_win-4.webp",
+     "sprites/girl_win-5.webp"
+    ]
+   },
+   "clap": {
+    "n": 48,
+    "x": 0,
+    "y": 87,
+    "w": 251,
+    "h": 403,
+    "cols": 7,
+    "capacity": 28,
+    "pages": [
+     "sprites/girl_clap.webp",
+     "sprites/girl_clap-1.webp"
+    ]
+   },
+   "cheer": {
+    "n": 120,
+    "x": 0,
+    "y": 77,
+    "w": 276,
+    "h": 413,
+    "cols": 6,
+    "capacity": 24,
+    "pages": [
+     "sprites/girl_cheer.webp",
+     "sprites/girl_cheer-1.webp",
+     "sprites/girl_cheer-2.webp",
+     "sprites/girl_cheer-3.webp",
+     "sprites/girl_cheer-4.webp"
+    ]
+   },
+   "spin": {
+    "n": 72,
+    "x": 0,
+    "y": 0,
+    "w": 238,
+    "h": 490,
+    "cols": 8,
+    "capacity": 24,
+    "pages": [
+     "sprites/girl_spin.webp",
+     "sprites/girl_spin-1.webp",
+     "sprites/girl_spin-2.webp"
+    ]
+   }
+  }
+ }
+}
